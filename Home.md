@@ -1,7 +1,7 @@
 # QA automation education
 
 ##  DevOps:
-- [Jenkins build for simple web UI testing]
+- [Jenkins build on docker for simple web UI testing](Ubuntu server + Docker + Jenkins + Selenium Grid)
 
 
 
