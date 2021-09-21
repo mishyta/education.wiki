@@ -4,7 +4,7 @@
 ##  DevOps:
 
 ### Guides
-- [Jenkins build for simple web UI testing] (Ubuntu server + Docker + Jenkins + Selenium Grid + simple python test)
+- [Build simple web UI testing on CI/CD(Jenkins)] (Ubuntu server + Docker + Jenkins + Selenium Grid + simple python test)
 
 
 
