@@ -7,4 +7,4 @@
 
 
 
-[Jenkins build for simple web UI testing]: <https://github.com/joemccann/dillinger>
+[Jenkins build for simple web UI testing]: <https://github.com/mishyta/education/wiki/DevOps>
