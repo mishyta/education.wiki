@@ -1,4 +1,4 @@
-#QA automation education
+# QA automation education
 
 ##  DevOps:
 - [Jenkins build for simple web UI testing]
