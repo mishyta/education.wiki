@@ -1,1 +1,4 @@
-Welcome to the education wiki!
+# QA automatio education
+
+* DevOps:
+-- Jenkins build for simple web UI testing
