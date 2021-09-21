@@ -1,6 +1,6 @@
 # QA automation education
 ### Guides
-- [Jenkins build for simple web UI testing] (Windows + Hyper-V + Ubuntu server + Docker + Jenkins + Selenium Grid)
+- [Jenkins build for simple web UI testing] (Windows + Hyper-V + Ubuntu server + Docker + Jenkins + Selenium Grid + simple python test)
 
 ***
 ##  DevOps:
