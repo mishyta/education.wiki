@@ -2,6 +2,7 @@
 
 ##  DevOps:
 ### Tools:
+- [Hyper-V] (windows)
 
 ### Guides
 - [Jenkins build for simple web UI testing] (Ubuntu server + Docker + Jenkins + Selenium Grid)
