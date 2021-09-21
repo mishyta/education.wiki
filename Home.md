@@ -1,12 +1,13 @@
 # QA automation education
 
 ##  DevOps:
+### Tools:
 
 ### Guides
-- [Jenkins build for simple web UI testing] (Windows Hyper-V + Ubuntu server + Docker + Jenkins + Selenium Grid)
+- [Jenkins build for simple web UI testing] (Ubuntu server + Docker + Jenkins + Selenium Grid)
 
 
-## Python
+## Python:
 
 
 [Jenkins build for simple web UI testing]: <https://github.com/mishyta/education/wiki/DevOps>
