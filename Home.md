@@ -1,7 +1,16 @@
 # QA automation education
-
 ***
-##  DevOps:
+## [SSH]:
+
+[SSH]: <https://github.com/mishyta/education/wiki/SSH>
+
+- [scp] How to copy file by ssh
+
+[scp]: <https://github.com/mishyta/education/wiki/SSH#scp>
+***
+##  [DevOps]:
+
+[DevOps]: <https://github.com/mishyta/education/wiki/DevOps>
 
 ### Guides
 - [Build simple web UI testing on CI/CD(Jenkins)] (Ubuntu server + Docker + Jenkins + Selenium Grid + simple python test)
