@@ -10,9 +10,9 @@
 ***
 ##  [DevOps]:
 ### Jenkins
-- [Simple docker-compose for run jenkins]
+- [Simple docker-compose.yml for run jenkins]
 
-[Simple docker-compose for run jenkins]: <>
+[Simple docker-compose.yml for run jenkins]: <https://github.com/mishyta/education/wiki/DevOps#simple-docker-composeyml-for-run-jenkins>
 
 [DevOps]: <https://github.com/mishyta/education/wiki/DevOps>
 
