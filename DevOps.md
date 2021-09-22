@@ -8,8 +8,6 @@ services:
 jenkins:
     image: jenkins/jenkins:lts
     restart: always
-    networks:
-      - jenkins_connect
     privileged: true
     user: root
     ports:
