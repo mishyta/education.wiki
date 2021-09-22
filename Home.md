@@ -9,10 +9,19 @@
 [scp]: <https://github.com/mishyta/education/wiki/SSH#scp>
 ***
 ##  [DevOps]:
-### Jenkins
-- [Simple docker-compose.yml for run jenkins]
+### docker-compose
 
-[Simple docker-compose.yml for run jenkins]: <https://github.com/mishyta/education/wiki/DevOps#simple-docker-composeyml-for-run-jenkins>
+- Simple docker-compose.yml for run
+    - [jenkins]
+    - [selenium-hub] 
+    - [selenium-node_chrome] 
+    - [selenium-node_firefox]
+
+[jenkins]: <https://github.com/mishyta/education/wiki/DevOps#simple-docker-composeyml-for-run-jenkins>
+[selenium-hub]: <https://github.com/mishyta/education/wiki/DevOps#simple-docker-composeyml-for-run-selenium-hub>
+[selenium-node_chrome]: <https://github.com/mishyta/education/wiki/DevOps#simple-docker-composeyml-for-run-selenium-node_chrome>
+[selenium-node_firefox]: <https://github.com/mishyta/education/wiki/DevOps#simple-docker-composeyml-for-run-selenium-node_firefox>
+
 
 [DevOps]: <https://github.com/mishyta/education/wiki/DevOps>
 
