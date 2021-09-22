@@ -17,9 +17,9 @@
 
 [Build simple web UI testing on CI/CD(Jenkins)]: <https://github.com/mishyta/education/wiki/DevOps>
 
-- [Up selenoid] 
+- [Run selenoid] 
 
-[Up selenoid]: <https://github.com/mishyta/education/wiki/DevOps>
+[Run selenoid]: <https://github.com/mishyta/education/wiki/DevOps#run-selenoid>
 
 ***
 ## Python:
