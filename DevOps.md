@@ -1,6 +1,27 @@
 # Jenkins
 ***
-## Simple docker-compose for run jenkins
+## Simple docker-compose.yml for run jenkins
+
+```
+version: "3"
+services:
+jenkins:
+    image: jenkins/jenkins:lts
+    restart: always
+    networks:
+      - jenkins_connect
+    privileged: true
+    user: root
+    ports:
+      - 8080:8080
+      - 50000:50000
+    container_name: jenkins
+    volumes:
+      - home/jenkins:/var/jenkins_home
+      - /var/run/docker.sock:/var/run/docker.sock
+      - /usr/local/bin/docker:/usr/local/bin/docker
+```
+
 ***
 # Guides
 ***
