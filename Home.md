@@ -36,7 +36,7 @@
 
 ***
 ## Python:
-***
+
 ### Allure
 * [Config allure-result generate in code]
 
