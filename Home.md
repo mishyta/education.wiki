@@ -36,7 +36,11 @@
 
 ***
 ## Python:
+***
+### Allure
+* [Config allure-result generate in code]
 
+[Config allure-result generate in code]: <https://github.com/mishyta/education/wiki/Python#config-allure-result-generate-in-code>
 
 
 
